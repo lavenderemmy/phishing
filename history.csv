@@ -1,0 +1,12 @@
+timestamp,url,prediction,confidence_pct,verdict
+2026-05-03 19:22:18,https://www.google.com,0,98.0,✅ Legitimate
+2026-05-03 19:11:00,https://192.168.1.1/login.php?redirect=paypal.com,1,76.0,⚠️ Phishing
+2026-05-03 18:03:36,http://www.goog-le.com,1,51.0,⚠️ Phishing
+2026-05-03 18:03:17,"http://www.goog,le.com",0,56.67,✅ Legitimate
+2026-05-03 18:03:07,http://www.google.com,0,69.67,✅ Legitimate
+2026-05-03 18:02:59,http://www.goog-le.com,1,51.0,⚠️ Phishing
+2026-05-03 17:59:32,https://www.goog-le.com,0,73.33,✅ Legitimate
+2026-05-03 17:58:24,"https://www.goog,le.com",0,82.0,✅ Legitimate
+2026-05-03 17:50:46,http://paypa1-secure-login.tk/account/verify,1,100.0,⚠️ Phishing
+2026-05-03 17:40:33,https://www.google.com,0,98.0,✅ Legitimate
+2026-05-03 17:39:48,http://paypa1-secure-login.tk/account/verify,1,100.0,⚠️ Phishing

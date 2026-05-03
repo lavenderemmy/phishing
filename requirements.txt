@@ -1,0 +1,24 @@
+# Phishing URL Detector — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core ML
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Dashboard
+streamlit>=1.30.0
+
+# Charts
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# URL / feature extraction
+tldextract>=3.4.0
+python-whois>=0.8.0
+
+# Utilities (usually pre-installed)
+# urllib (stdlib)
+# re      (stdlib)
+# socket  (stdlib)
+# ipaddress (stdlib)
